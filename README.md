@@ -86,6 +86,7 @@ SparkSQL has [serveral built-in Data Sources](https://spark.apache.org/docs/late
 ### Monitoring
 
 * [Data Mechanics Delight](https://github.com/datamechanics/delight) <img src="https://img.shields.io/github/last-commit/datamechanics/delight.svg"> - Cross-platform monitoring tool (Spark UI / Spark History Server replacement).
+* [IceGraph](https://github.com/YanivZalach/IceGraph) <img src="https://img.shields.io/github/last-commit/YanivZalach/IceGraph.svg"> - Read-only Apache Iceberg debugger that shows table metadata, snapshots, manifests, and data files as an interactive graph, reading tables over Spark Connect.
 
 ### Utilities
 
